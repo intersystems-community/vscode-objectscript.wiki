@@ -1,4 +1,4 @@
-To be able to connect to any InterSystems product, you can add/change these settings in file `.vscode/settings.json`
+To be able to connect to any InterSystems product, you can add/change these settings in file `.vscode/settings.json` of your project
 ```
   "objectscript.conn": {
     "active": true,
