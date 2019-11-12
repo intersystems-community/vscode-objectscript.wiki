@@ -1,0 +1,23 @@
+It is possible to configure VSCode-ObjectScript to edit code directly on the server. Useful in cases when source code stored in SCM as XML and used SourceControl class in Studio.
+It can be configured as [multi-root workspaces](https://code.visualstudio.com/docs/editor/multi-root-workspaces), the feature from VSCode.
+First of all, you should configure the connection to InterSystems as described [here](https://github.com/daimor/vscode-objectscript/wiki/Connect-to-InterSystems-IRIS).
+
+Add any file with extension `.code-workspace`, with content similar to this.
+```JSON
+{
+  "folders": [
+    {
+      "name": "my-project",
+      "path": ".",
+    },
+    {
+      "uri": "isfs://my-project",
+      "name": "server"
+    }
+  ]
+}
+```
+**Important**, `my-project` in `isfs://` uri, should be the same as the name of any folder where we will have settings for connection.  
+
+When you save this file, VSCode will show you a button with an offer to open this as workspace. Do it.
+With the next start of VSCode, you will see two folders in the root with the names described in `.code-workspace` file. `server` folder if expanded will show any code on configured server and namespace, routines and classes in one place. You can now edit this code. If you have SourceControl class, it should be configured the way, to export files in the same location which used in VSCode workspace.
