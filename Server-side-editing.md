@@ -14,10 +14,13 @@ Add any file with extension `.code-workspace`, with content similar to this.
       "uri": "isfs://my-project",
       "name": "server"
     }
-  ]
+  ],
+  "settings": {
+	"objectscript.serverSideEditing": true
+  }
 }
 ```
-**Important**, `my-project` in `isfs://` uri, should be the same as the name of any folder where we will have settings for connection.  
+**Important**, `my-project` in `isfs://` uri, should be the same as the name of any folder where we will have settings for the connection.  
 
 When you save this file, VSCode will show you a button with an offer to open this as workspace. Do it.
 With the next start of VSCode, you will see two folders in the root with the names described in `.code-workspace` file. `server` folder if expanded will show any code on configured server and namespace, routines and classes in one place. You can now edit this code. If you have SourceControl class, it should be configured the way, to export files in the same location which used in VSCode workspace.
