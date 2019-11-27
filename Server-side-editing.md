@@ -16,7 +16,7 @@ Add any file with extension `.code-workspace`, with content similar to this.
     }
   ],
   "settings": {
-	"objectscript.serverSideEditing": true
+    "objectscript.serverSideEditing": true
   }
 }
 ```
