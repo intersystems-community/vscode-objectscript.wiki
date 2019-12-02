@@ -28,34 +28,34 @@ With the next start of VSCode, you will see two folders in the root with the nam
 Example with connection to different namespaces on the same server.
 ```JSON
 {
-    "folders": [
-        {
-            "name": "myapp",
-            "path": ".",
-        },
-        {
-            "uri": "isfs://myapp",
-            "name": "server",
-        },
-        {
-            "uri": "isfs://myapp?ns=USER",
-            "name": "user",
-        },
-        {
-            "uri": "isfs://myapp?ns=%SYS",
-            "name": "system",
-        }
-    ],
-    "settings": {
-        "files.exclude": {},
-        "objectscript.conn": {
-            "active": true,
-            "username": "_system",
-            "password": "SYS",
-            "ns": "MYAPP",
-            "port": 52773,
-        },
-        "objectscript.serverSideEditing": true
+  "folders": [
+    {
+      "name": "myapp",
+      "path": ".",
+    },
+    {
+      "uri": "isfs://myapp",
+      "name": "server",
+    },
+    {
+      "uri": "isfs://myapp?ns=USER",
+      "name": "user",
+    },
+    {
+      "uri": "isfs://myapp?ns=%SYS",
+      "name": "system",
     }
+  ],
+  "settings": {
+    "files.exclude": {},
+    "objectscript.conn": {
+      "active": true,
+      "username": "_system",
+      "password": "SYS",
+      "ns": "MYAPP",
+      "port": 52773,
+    },
+    "objectscript.serverSideEditing": true
+  }
 }
 ```
