@@ -24,3 +24,38 @@ Add any file with extension `.code-workspace`, with content similar to this.
 
 When you save this file, VSCode will show you a button with an offer to open this as workspace. Do it.
 With the next start of VSCode, you will see two folders in the root with the names described in `.code-workspace` file. `server` folder if expanded will show any code on configured server and namespace, routines and classes in one place. You can now edit this code. If you have SourceControl class, it should be configured the way, to export files in the same location which used in VSCode workspace.
+
+Example with connection to different namespaces on the same server.
+```JSON
+{
+    "folders": [
+        {
+            "name": "myapp",
+            "path": ".",
+        },
+        {
+            "uri": "isfs://myapp",
+            "name": "server",
+        },
+        {
+            "uri": "isfs://myapp?ns=USER",
+            "name": "user",
+        },
+        {
+            "uri": "isfs://myapp?ns=%SYS",
+            "name": "system",
+        }
+    ],
+    "settings": {
+        "files.exclude": {},
+        "objectscript.conn": {
+            "active": true,
+            "username": "_system",
+            "password": "SYS",
+            "ns": "MYAPP",
+            "port": 52773,
+        },
+        "objectscript.serverSideEditing": true
+    }
+}
+```
