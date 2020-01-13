@@ -59,3 +59,22 @@ Example with connection to different namespaces on the same server.
   }
 }
 ```
+
+CSP support
+---
+To get access to edit CSP files on a server, you can configure uri in format `isfs://myapp{csp_application}?csp`
+For example: 
+```
+"uri": "isfs://myapp/csp/user?csp"
+```
+Will give you access to the content of `/csp/user` CSP application, where flag `csp` is mandatory. Any changes in this virtual folder will be saved on the server.
+
+Filters
+---
+There are some more filtering options.
+- `isfs://myapp?type=cls`, will show only classes
+- `isfs://myapp?type=rtn`, will show only routines, mac, int and inc files
+- `isfs://myapp?generated=1`, will show generated files as well as not generated
+- `isfs://myapp?filter=%Z*.cls,%z*.cls,%Z*.mac`, comma-delimited list of search options, ignores `type`
+- `isfs://myapp?flat=1`, a flat list of files does not split packages as folders.
+`flat` and `generated` can be combined with each other, and with `type` or `filter`. When `filter` specified `type` ignored.
