@@ -1,8 +1,8 @@
 # Code Formatting
 In previous versions of the objectscript plugin, VSCode code completion suggested commands and functions only in UPPERCASE. Now you can select the capitalization style you prefer. There are three options:
-* upper -- all uppercase
-* lower -- all lower case
-* word -- capitalize initial letter of each word
+* upper - all uppercase
+* lower - all lower case
+* word - capitalize initial letter of each word
 ```
 "objectscript.format": {
   "commandCase": "word",
