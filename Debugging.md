@@ -1,5 +1,5 @@
 Example of `.vscode/launch.json` file:
-```JSON
+```JSONC
 {
 // Use IntelliSense to learn about possible attributes.
 // Hover to view descriptions of existing attributes.
