@@ -1,7 +1,6 @@
-To be able to use many plugin features, you need to configure the connection to Caché server first.
-
-- Find a 'objectscript.conn' section in workspace settings (File - Preferences - Settings), do not forget to set `active` to `true`
-  `port` should follow to web port of instance (usually by default, 57772 for Caché/Ensemble, 52773 for IRIS)
+# Connect to InterSystems IRIS
+To be able to use many of the plugin features, you first need to configure the connection to an InterSystems IRIS or Caché server.
+* Find an 'objectscript.conn' section in workspace settings by following the menu sequence File > Preferences > Settings. Do not forget to set active to true. Set port to the web port of the instance you want to connect to. By default, this is 57772 for Caché/Ensemble and 52773 for InterSystems IRIS.
   ```JSON
   "objectscript.conn": {
     "active": true,
@@ -14,5 +13,5 @@ To be able to use many plugin features, you need to configure the connection to 
     "https": false
   }
   ```
-- Change settings according to your Caché/IRIS instance
-- You will see related output in "Output" while switched to "ObjectScript" channel (right drop-down menu on top of the output window)
+*	Change settings to those appropriate to your Caché or InterSystems IRIS instance.
+* You will see related output in "Output" while switched to "ObjectScript" channel (right drop-down menu on top of the output window).
