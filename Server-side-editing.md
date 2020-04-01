@@ -1,8 +1,11 @@
-It is possible to configure VSCode-ObjectScript to edit code directly on the server. Useful in cases when source code stored in SCM as XML and used SourceControl class in Studio.
-It can be configured as [multi-root workspaces](https://code.visualstudio.com/docs/editor/multi-root-workspaces), the feature from VSCode.
-First of all, you should configure the connection to InterSystems as described [here](https://github.com/daimor/vscode-objectscript/wiki/Connect-to-InterSystems-IRIS).
+It is possible to configure `VSCode-ObjectScript` to edit code directly on the server, which is useful in cases where source code is stored in SCM as XML and managed using Studio Source Control hooks.
 
-Add any file with extension `.code-workspace`, with content similar to this.
+You can configure this mode of operation using the [multi-root workspaces](https://code.visualstudio.com/docs/editor/multi-root-workspaces) feature from VSCode.
+
+First, you should configure the connection to InterSystems as described [here](https://github.com/daimor/vscode-objectscript/wiki/Connect-to-InterSystems-IRIS).
+
+Add a file with extension `.code-workspace`, with content similar to this.
+
 ```JSON
 {
   "folders": [
@@ -20,12 +23,14 @@ Add any file with extension `.code-workspace`, with content similar to this.
   }
 }
 ```
-**Important**, `my-project` in `isfs://` uri, should be the same as the name of any folder where we will have settings for the connection.  
+**Important**, `my-project` in the `isfs://` uri, should be the same as the name of any folder where we have settings for the connection.  
 
-When you save this file, VSCode will show you a button with an offer to open this as workspace. Do it.
-With the next start of VSCode, you will see two folders in the root with the names described in `.code-workspace` file. `server` folder if expanded will show any code on configured server and namespace, routines and classes in one place. You can now edit this code. If you have SourceControl class, it should be configured the way, to export files in the same location which used in VSCode workspace.
+When you save this file, VSCode shows you a button with an offer to open this as a workspace. Do it.
 
-Example with connection to different namespaces on the same server.
+With the next start of VSCode, you see two folders in the root with the names described in the `.code-workspace` file. The `server` folder, if expanded, shows any code on configured server and namespace, routines and classes in one place. You can now edit this code. If you have SourceControl class, it should be configured to export files in the same location which is used in the VSCode workspace.
+
+Example with connection to different namespaces on the same server:
+
 ```JSON
 {
   "folders": [
@@ -64,21 +69,21 @@ Example with connection to different namespaces on the same server.
 }
 ```
 
-CSP support
+## CSP support
 ---
-To get access to edit CSP files on a server, you can configure uri in format `isfs://myapp{csp_application}?csp`
+To get access to edit CSP files on a server, you can configure uri in the format `isfs://myapp{csp_application}?csp`
 For example: 
 ```
 "uri": "isfs://myapp/csp/user?csp"
 ```
-Will give you access to the content of `/csp/user` CSP application, where flag `csp` is mandatory. Any changes in this virtual folder will be saved on the server.
+This gives you access to the content of the `/csp/user` CSP application, where the flag `csp` is mandatory. Any changes in this virtual folder are saved on the server.
 
-Filters
+## Filters
 ---
 There are some more filtering options.
-- `isfs://myapp?type=cls`, will show only classes
-- `isfs://myapp?type=rtn`, will show only routines, mac, int and inc files
-- `isfs://myapp?generated=1`, will show generated files as well as not generated
-- `isfs://myapp?filter=%Z*.cls,%z*.cls,%Z*.mac`, comma-delimited list of search options, ignores `type`
-- `isfs://myapp?flat=1`, a flat list of files does not split packages as folders.
-`flat` and `generated` can be combined with each other, and with `type` or `filter`. When `filter` specified `type` ignored.
+- `isfs://myapp?type=cls`, shows only classes
+- `isfs://myapp?type=rtn`, shows only routines, mac, int and inc files
+- `isfs://myapp?generated=1`, shows generated files as well as not generated
+- `isfs://myapp?filter=%Z*.cls,%z*.cls,%Z*.mac`, is a comma-delimited list of search options, ignores `type`
+- `isfs://myapp?flat=1`, is a flat list of files that does not split packages as folders.
+`flat` and `generated` can be combined with each other, and with `type` or `filter`. When `filter` is specified `type` is ignored.
