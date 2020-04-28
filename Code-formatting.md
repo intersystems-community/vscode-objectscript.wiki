@@ -12,6 +12,6 @@ You can see how it works below.
 
 ![](https://community.intersystems.com/sites/default/files/inline/images/images/ezgif_com-optimize.gif)
 
-VSCode itself has formatting support using Meta/Alt+Shift+F, and it can format code using configured rules. Currently, it can replace abbreviated commands and functions with the complete name, control capitalization as above, and fix indention by substituting tabs for spaces.
+VSCode itself has formatting support using Meta/Alt+Shift+F, and it can format code using configured rules. Currently, it can replace abbreviated commands and functions with the complete name, control capitalization as above, and fix indentation by substituting tabs for spaces.
 
 ![](https://community.intersystems.com/sites/default/files/inline/images/images/ezgif_com-optimize%20(1).gif)
