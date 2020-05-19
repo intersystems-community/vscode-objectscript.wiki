@@ -8,22 +8,24 @@ Add a file with extension `.code-workspace`, with content similar to this.
 
 ```JSON
 {
-  "folders": [
-    {
-      "name": "my-project",
-      "path": ".",
-    },
-    {
-      "uri": "isfs://my-project",
-      "name": "server"
+    "folders": [
+        {
+            "uri": "isfs://src", 
+        }
+    ],
+    "settings": {
+	“objectscript.conn”: {
+		“active”: true, 
+		“host”: “127.0.0.1”, 
+		“port”: 57332, 
+		“username”: “_SYSTEM”, 
+		“ns”: “USER”, 
+		“https”: false
+	},
+"objectscript.serverSideEditing": true
     }
-  ],
-  "settings": {
-    "objectscript.serverSideEditing": true
-  }
 }
 ```
-**Important**, `my-project` in the `isfs://` uri, should be the same as the name of any folder where we have settings for the connection.  
 
 When you save this file, VSCode shows you a button with an offer to open this as a workspace. Do it.
 
