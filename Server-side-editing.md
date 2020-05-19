@@ -10,19 +10,19 @@ Add a file with extension `.code-workspace`, with content similar to this.
 {
     "folders": [
         {
-            "uri": "isfs://src", 
+            "uri": "isfs://my-local-place",
         }
     ],
     "settings": {
-	“objectscript.conn”: {
-		“active”: true, 
-		“host”: “127.0.0.1”, 
-		“port”: 57332, 
-		“username”: “_SYSTEM”, 
-		“ns”: “USER”, 
-		“https”: false
-	},
-"objectscript.serverSideEditing": true
+        "objectscript.conn": {
+            "active": true,
+            "host": "127.0.0.1",
+            "port": 57332,
+            "username": "_SYSTEM",
+            "ns": "USER",
+            "https": false
+        },
+        "objectscript.serverSideEditing": true
     }
 }
 ```
