@@ -89,4 +89,5 @@ There are some more filtering options.
 - `isfs://myapp?filter=%Z*.cls,%z*.cls,%Z*.mac`, is a comma-delimited list of search options, ignores `type`
 - `isfs://myapp?flat=1`, is a flat list of files that does not split packages as folders.
 - `isfs://myapp?ns=<namespace>&flat=1&generated=1&filter=%sqlcq.<namespace>*.cls, %sqlcq.<namespace>*.int`, view cached query class code and modify the .int code. Replace `<namespace>` as appropriate.
+
 `flat` and `generated` can be combined with each other, and with `type` or `filter`. When `filter` is specified `type` is ignored.
