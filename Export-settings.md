@@ -1,3 +1,5 @@
+# This Wiki has been replaced by [NEW DOCUMENTATION](https://intersystems-community.github.io/vscode-objectscript/)
+
 There are a few settings that control how the code is exported to the local machine from the server. `VSCode-ObjectScript` expects that these settings follow the folders' structure taken for your project.
 
 - `objectscript.export.folder` -- Root for ObjectScript sources in the project. Default value is `src`. The empty value is accepted and considered as a root of the project.

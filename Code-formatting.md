@@ -1,3 +1,5 @@
+# This Wiki has been replaced by [NEW DOCUMENTATION](https://intersystems-community.github.io/vscode-objectscript/)
+
 In previous versions of the objectscript plugin, VSCode code completion suggested commands and functions only in UPPERCASE. Now you can select the capitalization style you prefer. There are three options:
 * upper - all uppercase
 * lower - all lower case

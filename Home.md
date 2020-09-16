@@ -1,3 +1,5 @@
+# This Wiki has been replaced by [NEW DOCUMENTATION](https://intersystems-community.github.io/vscode-objectscript/)
+
 Welcome to the VSCode-ObjectScript wiki!
 
 * [Installation VSCode-ObjectScript](Installation)
@@ -6,3 +8,5 @@ Welcome to the VSCode-ObjectScript wiki!
 * [Export Settings](Export-settings)
 * [Debugging](Debugging)
 * [Server-side Editing](Server-side-editing)
+
+# This Wiki has been replaced by [NEW DOCUMENTATION](https://intersystems-community.github.io/vscode-objectscript/)

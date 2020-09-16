@@ -1,3 +1,5 @@
+# This Wiki has been replaced by [NEW DOCUMENTATION](https://intersystems-community.github.io/vscode-objectscript/)
+
 It is possible to configure `VSCode-ObjectScript` to edit code directly on the server, which is useful in cases where source code is stored in SCM as XML and managed using Studio Source Control hooks.
 
 You can configure this mode of operation using the [multi-root workspaces](https://code.visualstudio.com/docs/editor/multi-root-workspaces) feature from VSCode.

@@ -1,3 +1,5 @@
+# This Wiki has been replaced by [NEW DOCUMENTATION](https://intersystems-community.github.io/vscode-objectscript/)
+
 Example of `.vscode/launch.json` file:
 ```JSONC
 {
