@@ -53,10 +53,6 @@ Example with connection to different namespaces on the same server:
     {
       "uri": "isfs://myapp?ns=%SYS",
       "name": "system",
-    },
-    {
-      "uri": "isfs://user@directserver:port?ns=%SYS",
-      "name": "system",
     }
   ],
   "settings": {
