@@ -6,7 +6,6 @@ To be able to use many of the plugin features, you first need to configure the c
   {
     "objectscript.conn": {
       "active": true,
-      "label": "LOCAL",
       "host": "127.0.0.1",
       "port": 52773,
       "username": "user",
