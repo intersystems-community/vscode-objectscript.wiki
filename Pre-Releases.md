@@ -25,8 +25,8 @@ Every time a release is done from `master` (maintenance, minor or major) it is a
 ## Publishing the Pre-Release extension
 1. [Draft a new release](https://github.com/intersystems-community/vscode-objectscript/releases/new).
    - Make sure you pick `prerelease` as the target branch (the default is `master`).
-   - In the "Choose a tag" field, type a new tag. For instance if you are doing this on 28th February 2022 after merging `pre-sync-1.4.4` the pre-release tag name must be `v1.5.2022022801`. Be sure to remember the `v` prefix.
-   - Use the same string for the release title as you used for the new tag, e.g. `v1.5.2022022801`.
+   - In the "Choose a tag" field, type a new tag. For instance if you are doing this on 28th February 2022 after merging `pre-sync-1.4.4` the pre-release tag name must be `v1.5.2022022801` -- be sure to remember the `v` prefix.
+   - Use the same string for the release title as you used for the new tag, e.g. `v1.5.2022022801`
    - For the release description the phrase "See CHANGELOG for details" is adequate.
    - Leave the "This is a pre-release" checkbox UNCHECKED. What GitHub calls a pre-release is not the same kind of thing as we are about to publish on Marketplace.
 2. Click "Publish release".

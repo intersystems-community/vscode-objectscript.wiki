@@ -29,8 +29,8 @@ It is important that no other PRs get merged into master between now and the tim
 ## Publish release
 1. [Draft a new release](https://github.com/intersystems-community/vscode-objectscript/releases/new).
    - Use `master` as the target branch (this is the default).
-   - In the "Choose a tag" field, type a new tag. You must use the version string prefixed with `v`, e.g. `v1.4.4`.
-   - Use the same string for the release title as you used for the new tag, e.g. `v1.4.4`.
+   - In the "Choose a tag" field, type a new tag. You must use the version string prefixed with `v`, e.g. `v1.4.4`
+   - Use the same string for the release title as you used for the new tag, e.g. `v1.4.4`
    - For the release description the phrase "See CHANGELOG for details" is adequate.
 2. Click "Publish release".
 
