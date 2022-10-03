@@ -22,9 +22,9 @@ Here's how we publish a new release of the extension to Marketplace.
 
 It is important that no other PRs get merged into master between now and the time the new release has been published (see next section).
 
-> If the release being prepared is a **major** or a **minor** one you **MUST** [publish a new pre-release version](Pre-Releases) to Marketplace **BEFORE** continuing beyond here. The (odd) minor number of the pre-release's version string must be one greater that the (even) minor number of the regular release you are preparing here. For example when releasing `1.6.0` on 6th April 2022 publish the pre-release `1.7.2022040601` at this point.
+> _IF_ the release being prepared is a **major** or a **minor** one _AND_ it is not intended to supersede the current pre-release (if there is one), _THEN_ you **MUST** [publish a new pre-release version](Pre-Releases) to Marketplace **BEFORE** continuing beyond here. The (odd) minor number of the pre-release's version string must be one greater that the (even) minor number of the regular release you are preparing here. For example when preparing to release `1.6.0` on 6th April 2022 publish the pre-release `1.7.2022040601` first.
 > 
-> Failure to do this will mean that users who previously opted to install a pre-release from Marketplace may get automatically switched to the new regular (non-pre-release) version. To resume using pre-release features they will then have to switch back to the pre-release again and disable automatic updating until the new (higher) pre-release is on Marketplace.
+> Failure to do this will mean that users who previously opted to install a pre-release from Marketplace may get automatically switched to the new regular (non-pre-release) version. To resume using pre-release features they will then have to switch back to the pre-release again and disable automatic updating until a new (higher-numbered) pre-release is on Marketplace.
 
 ## Publish release
 1. [Draft a new release](https://github.com/intersystems-community/vscode-objectscript/releases/new).
